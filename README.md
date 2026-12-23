@@ -1,6 +1,6 @@
 # Hi, I'm Rachid
 
-DevSecOps / dev. I like to code, so I build things in my free time,
+DevSecOps / Developer. I like to code, so I build things in my free time,
 these days mostly with Claude.
 
 ## Things I've made

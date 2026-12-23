@@ -1,33 +1,18 @@
-# Hello I'm Petouha
-## Cybersecurity Student | Pentesting Enthusiast | Wannabe Developer
+# Hi, I'm Rachid
 
-## About me
-- Young student in his final year of studies who's looking for a job
-- I enjoy :
-  - Web penetration testing
-  - Reverse engineering
-  - Developing small tools and apps
-  - The world of cybersecurity
+DevSecOps / dev. I like to code, so I build things in my free time,
+these days mostly with Claude.
 
-Feel free to contact me if you have an interesting project !
+## Things I've made
 
-## Some Root-me stats :  
-![Root-me-stats](https://root-me-diff.vercel.app/rm-gh?nickname=Petouha&gstats=show&style=dark)
+- [**Diode**](https://github.com/Petouha/diode): a dot-matrix design system for Android and the web, inspired by Nothing OS. [Live demo](https://petouha.github.io/diode/)
+- [**Who Won**](https://github.com/Petouha/who-won): tracks EA FC matches between friends, with a leaderboard, head-to-head stats and balanced team draws.
+- [**GlyphBarComposer**](https://github.com/Petouha/GlyphBarComposer-4a): my fork of a Glyph light composer for Nothing phones. I added per-contact and per-content notification rules.
+- [**Pentest Infra**](https://github.com/Petouha/pentest-infra): a small Docker lab to practice pivoting and privilege escalation.
+- [**EVS-Raclette**](https://github.com/Petouha/evs-raclette): a proof of concept for electronic voting with homomorphic ElGamal.
 
+## Also into
 
+Web pentesting, reverse engineering and the occasional Root-Me challenge.
 
-
-<!--
-**Petouha/Petouha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Root-Me stats](https://root-me-diff.vercel.app/rm-gh?nickname=Petouha&gstats=show&style=dark)
